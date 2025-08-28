@@ -1,2 +1,2 @@
 # steamautoapp
-automatiza apps custumisados para steam
+automatiza apps custumisados para steam linux atualmente
